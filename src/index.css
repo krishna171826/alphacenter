@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+.hero-shell {
+	background:
+		radial-gradient(ellipse 34rem 28rem at 0% 82%, rgba(239, 218, 187, 0.34), transparent 70%),
+		radial-gradient(ellipse 38rem 34rem at 100% 18%, rgba(195, 230, 243, 0.52), transparent 72%),
+		linear-gradient(112deg, #f8fbff 0%, #eff6ff 48%, #fbfaf8 100%);
+}
