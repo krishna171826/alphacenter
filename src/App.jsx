@@ -2,6 +2,7 @@ import Announcement from "./components/announcement";
 import Navbar from "./components/navbar";
 import Hero from "./components/hero";
 import FrenchCourses from "./components/french-courses";
+import SchoolSubjects from "./components/school-subjects";
 
 
 function App() {
@@ -11,6 +12,7 @@ function App() {
       <Navbar />
       <Hero />
       <FrenchCourses />
+      <SchoolSubjects />
     </div>
   );
 }
