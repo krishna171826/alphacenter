@@ -1,4 +1,5 @@
 import alphalogo from "../assets/alphalogo.png";
+import frontimg from "../assets/front-img.jpg";
 
 const highlights = [
   {
@@ -74,7 +75,7 @@ function Hero() {
         <div className="hero-visual relative mx-auto w-full max-w-[430px]">
           <div className="hero-photo-frame relative ml-auto aspect-[0.78] w-[76%] overflow-hidden rounded-t-[48%] rounded-b-[24px] bg-[#dce8f3] shadow-[0_24px_60px_rgba(26,57,97,0.14)]">
             <img
-              src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85"
+              src={frontimg}
               alt="Des élèves apprennent ensemble dans une salle de classe"
               className="h-full w-full object-cover object-center"
             />
