@@ -3,6 +3,7 @@ import Navbar from "./components/navbar";
 import Hero from "./components/hero";
 import FrenchCourses from "./components/french-courses";
 import SchoolSubjects from "./components/school-subjects";
+import StudentSupport from "./components/student-support";
 
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
       <Hero />
       <FrenchCourses />
       <SchoolSubjects />
+      <StudentSupport />
     </div>
   );
 }
