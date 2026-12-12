@@ -1,7 +1,7 @@
 import Announcement from "./components/announcement";
 import Navbar from "./components/navbar";
 import Hero from "./components/hero";
-
+import FrenchCourses from "./components/french-courses";
 
 
 function App() {
@@ -10,6 +10,7 @@ function App() {
       <Announcement />
       <Navbar />
       <Hero />
+      <FrenchCourses />
     </div>
   );
 }
