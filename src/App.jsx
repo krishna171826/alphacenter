@@ -4,6 +4,8 @@ import Hero from "./components/hero";
 import FrenchCourses from "./components/french-courses";
 import SchoolSubjects from "./components/school-subjects";
 import StudentSupport from "./components/student-support";
+import Contact from "./components/contact";
+import Footer from "./components/footer";
 
 
 function App() {
@@ -15,6 +17,8 @@ function App() {
       <FrenchCourses />
       <SchoolSubjects />
       <StudentSupport />
+      <Contact />
+      <Footer />
     </div>
   );
 }
