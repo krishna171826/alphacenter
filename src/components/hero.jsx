@@ -7,7 +7,7 @@ const highlights = [
     description: "Plus d’attention à chaque cours",
   },
   {
-    title: "Du CM1 au lycée",
+    title: "Du Maternel au lycée",
     description: "Un soutien à chaque étape scolaire",
   },
   {

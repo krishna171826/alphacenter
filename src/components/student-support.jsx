@@ -1,6 +1,8 @@
+import certificate from "../assets/cer.jpeg";
+
 const supportAreas = [
   {
-    title: "CM1–Lycée",
+    title: "Maternel–Lycée",
     description: "Tous les niveaux scolaires",
   },
   {
@@ -19,7 +21,7 @@ function StudentSupport() {
       <div className="mx-auto grid max-w-[1186px] overflow-hidden rounded-[28px] border border-white/10 bg-[#0a2140] md:min-h-[520px] md:grid-cols-[1.15fr_1fr]">
         <div className="relative min-h-[360px] overflow-hidden sm:min-h-[440px] md:min-h-0">
           <img
-            src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1400&q=85"
+            src={certificate}
             alt="Des élèves travaillent ensemble dans une salle de classe"
             className="absolute inset-0 h-full w-full object-cover object-[50%_58%]"
           />

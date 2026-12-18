@@ -48,7 +48,7 @@ function SchoolSubjects() {
             >
               Toutes les matières,
               <br />
-              du CM1 au lycée.
+              du Maternel au lycée.
             </h2>
           </div>
           <p className="max-w-[520px] pb-1 text-base leading-[1.8] text-[#60718b] md:justify-self-end">
